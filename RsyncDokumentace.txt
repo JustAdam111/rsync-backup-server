@@ -1,0 +1,52 @@
+Zálohovací server pomocí rsync - Adam Němec C3b
+
+Popis projektu
+
+Tento projekt ukazuje vytvoření jednoduchého zálohovacího serveru na systému Ubuntu Server.
+Zálohování je realizováno pomocí nástroje rsync, který kopíruje pouze změněná data.
+
+Projekt simuluje reálné zálohování dat používané v IT praxi.
+
+Použité technologie
+
+Ubuntu Server
+
+rsync
+
+cron
+
+VirtualBox
+
+Princip fungování
+
+Data jsou pravidelně kopírována ze zdrojového adresáře do zálohovacího adresáře pomocí nástroje rsync.
+
+Zdrojová data → rsync → Zálohovací server
+Struktura projektu
+
+/home/admin1/data – zdrojová data
+
+/srv/backup/client1 – zálohovaná data
+
+/home/admin1/backup.sh – skript pro zálohu
+
+/home/admin1/backup.log – log záloh
+
+Automatizace
+
+Zálohování je automatizováno pomocí nástroje cron, který spouští skript v pravidelných intervalech.
+
+Funkce projektu
+
+zálohování dat
+
+inkrementální kopírování
+
+automatické spouštění (cron)
+
+logování průběhu záloh
+
+Ukázka funkčnosti
+
+Po spuštění skriptu dojde ke zkopírování dat do zálohovací složky.
+Log obsahuje informace o průběhu zálohy.
